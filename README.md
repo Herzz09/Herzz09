@@ -28,17 +28,17 @@ Here you'll find some of my projects. Feel free to explore, test them and send s
 
 | Projeto · Project | Português | English |
 |---|---|---|
-| [**Update-Windows -----------------------➜**](https://github.com/Herzz09/Update-Windows) | Atualiza os programas e o Windows | Updates programs and Windows |
-| [**Update-Linux ➜**](https://github.com/Herzz09/Update-Linux) | Atualiza os aplicativos do Linux | Updates Linux applications |
+| [**Update-Windows**](https://github.com/Herzz09/Update-Windows) | Atualiza os programas e o Windows | Updates programs and Windows |
+| [**Update-Linux**](https://github.com/Herzz09/Update-Linux) | Atualiza os aplicativos do Linux | Updates Linux applications |
 
 ### 🎮 Apps
 
 | Projeto · Project | Português | English |
 |---|---|---|
-| [**Steam_Day ➜**](https://github.com/Herzz09/Steam_Day) | Lista jogos, DLCs e pacotes grátis na Steam, com a data de término das ofertas | Lists free games, DLCs and packages on Steam, with offer end dates |
+| [**Steam_Day**](https://github.com/Herzz09/Steam_Day) | Lista jogos, DLCs e pacotes grátis na Steam, com a data de término das ofertas | Lists free games, DLCs and packages on Steam, with offer end dates |
 
 ### 🌐 Networking
 
 | Projeto · Project | Português | English |
 |---|---|---|
-| [**Swbat ➜**](https://github.com/Herzz09/Swbat) | Mostra a senha do Wi-Fi atual | Shows the current Wi-Fi password |
+| [**Swbat**](https://github.com/Herzz09/Swbat) | Mostra a senha do Wi-Fi atual | Shows the current Wi-Fi password |
