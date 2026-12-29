@@ -28,7 +28,7 @@ Here you'll find some of my projects. Feel free to explore, test them and send s
 
 | Projeto · Project | Português | English |
 |---|---|---|
-| [**Update-Windows ➜**](https://github.com/Herzz09/Update-Windows) | Atualiza os programas e o Windows | Updates programs and Windows |
+| [**Update-Windows➜**](https://github.com/Herzz09/Update-Windows) | Atualiza os programas e o Windows | Updates programs and Windows |
 | [**Update-Linux ➜**](https://github.com/Herzz09/Update-Linux) | Atualiza os aplicativos do Linux | Updates Linux applications |
 
 ### 🎮 Apps
